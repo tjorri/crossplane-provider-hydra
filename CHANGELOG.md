@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.1.1](https://github.com/tjorri/crossplane-provider-hydra/compare/v1.1.0...v1.1.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** bump github.com/klauspost/compress from 1.19.0 to 1.20.2 ([#51](https://github.com/tjorri/crossplane-provider-hydra/issues/51)) ([ce113d9](https://github.com/tjorri/crossplane-provider-hydra/commit/ce113d9f970ef4ec9b8cb012c3306622ffb423e9))
+* **deps:** bump github.com/testcontainers/testcontainers-go ([#47](https://github.com/tjorri/crossplane-provider-hydra/issues/47)) ([81681de](https://github.com/tjorri/crossplane-provider-hydra/commit/81681dec49cb1661d96539548feb3f3889378b34))
+* **deps:** bump go.opentelemetry.io/otel/trace from 1.44.0 to 1.47.0 ([#46](https://github.com/tjorri/crossplane-provider-hydra/issues/46)) ([c1b49bc](https://github.com/tjorri/crossplane-provider-hydra/commit/c1b49bc172b983bfa7dd2f07489ce1405eb0fce7))
+* **deps:** bump the base-images group across 1 directory with 2 updates ([#48](https://github.com/tjorri/crossplane-provider-hydra/issues/48)) ([1760aff](https://github.com/tjorri/crossplane-provider-hydra/commit/1760aff295da447020b95aa14145a15bca92e843))
+* **deps:** bump the kubernetes group across 1 directory with 3 updates ([#49](https://github.com/tjorri/crossplane-provider-hydra/issues/49)) ([8b2b449](https://github.com/tjorri/crossplane-provider-hydra/commit/8b2b4498bba6dee6718e2dfc51d8beebc1ca302f))
+
 ## [1.1.0](https://github.com/tjorri/crossplane-provider-hydra/compare/v1.0.6...v1.1.0) (2026-10-30)
 
 
