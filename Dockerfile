@@ -13,7 +13,7 @@
 # `docker buildx` would otherwise run the build stage under QEMU user-mode
 # emulation once per target arch, which slows a `go build` by ~9×. Go's
 # native cross-compile support via GOOS/GOARCH runs at full native speed.
-FROM --platform=$BUILDPLATFORM golang:1.27-alpine@sha256:eb61c3873c97416fff0116553fff65d67a3549f72e11d9758849a689cdd8b523 AS build
+FROM --platform=$BUILDPLATFORM golang:1.27-alpine@sha256:8a75a689dd0c842764e6df05ff6d8a06fd2c2824f3668352f747bef28e6b39fa AS build
 ARG TARGETOS
 ARG TARGETARCH
 
@@ -23,6 +23,6 @@ RUN go mod download
 COPY . .
 RUN CGO_ENABLED=0 GOOS=${TARGETOS} GOARCH=${TARGETARCH} go build -o /provider ./cmd/provider/
 
-FROM gcr.io/distroless/static-debian13:nonroot@sha256:aafe993665bf6200db38a02c11a9351e782a84b6a45e7f33b6695638c88e3931
+FROM gcr.io/distroless/static-debian13:nonroot@sha256:8ce6dd87e9823c5b48dcfb2c8604714ccb351ce59607327bcc4957448da279b5
 COPY --from=build /provider /usr/local/bin/provider
 ENTRYPOINT ["provider"]
